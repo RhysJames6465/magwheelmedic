@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1020" role="img" aria-label="Mag Wheel Medic, Diamond cut finish">
+<g transform="translate(250.0 20) scale(0.5859375)">
+  <g id="rings" fill="none" stroke="#FFFFFF" stroke-width="12">
+    <circle cx="512" cy="512" r="444" />
+    <circle cx="512" cy="512" r="370" />
+    <circle cx="512" cy="512" r="296" />
+  </g>
+  <path id="letter-m" fill="#FFFFFF" d="M292 687V337H394L512 494L630 337H732V687H640V481L512 651L384 481V687Z" />
+  <g id="orange-accent" fill="#FFFFFF">
+    <path d="M512 68A444 444 0 0 1 956 512" fill="none" stroke="#FFFFFF" stroke-width="18" />
+    <circle cx="956" cy="512" r="28" />
+  </g>
+</g>
+<g fill="#FFFFFF" transform="translate(52.5 690)"><path transform="translate(0)" d="M0 80V0H20L35 30L50 0H70V80H50V34L35 60L20 34V80Z"/><path transform="translate(78)" d="M0 80L28 0H50L79 80H56L52 66H25L21 80ZM31 47H46L38 22Z"/><path transform="translate(172)" d="M65 13L51 29Q43 19 32 20Q15 21 15 40Q15 61 34 61Q43 61 48 56V48H32V31H68V65Q55 82 33 82Q-7 82-7 40Q-7-2 33-2Q53-2 65 13Z"/><path transform="translate(274)" d="M0 0H22L32 44L45 0H64L77 44L87 0H109L88 80H67L54 37L41 80H20Z"/><path transform="translate(391)" d="M0 0H21V30H43V0H64V80H43V50H21V80H0Z"/><path transform="translate(463)" d="M0 0H52V18H21V31H49V48H21V62H53V80H0Z"/><path transform="translate(524)" d="M0 0H52V18H21V31H49V48H21V62H53V80H0Z"/><path transform="translate(585)" d="M0 0H21V61H50V80H0Z"/><path transform="translate(669)" d="M0 80V0H20L35 30L50 0H70V80H50V34L35 60L20 34V80Z"/><path transform="translate(747)" d="M0 0H52V18H21V31H49V48H21V62H53V80H0Z"/><path transform="translate(808)" d="M0 0H27Q66 0 66 40Q66 80 27 80H0ZM21 19V61H27Q45 61 45 40Q45 19 27 19Z"/><path transform="translate(882)" d="M0 0H21V80H0Z"/><path transform="translate(916)" d="M71 13L57 29Q48 19 37 19Q17 19 17 40Q17 61 37 61Q48 61 57 51L71 67Q57 82 36 82Q-5 82-5 40Q-5-2 36-2Q58-2 71 13Z"/></g>
+<g fill="#FFFFFF" transform="translate(52.5 820) scale(1.1413 1)">
+<path d="M0 0H12Q30 0 30 17Q30 34 12 34H0ZM6 6V28H12Q24 28 24 17Q24 6 12 6Z" />
+<path transform="translate(55)" d="M0 0H6V34H0Z" />
+<path transform="translate(87)" d="M0 34L12 0H19L31 34H24L22 27H9L7 34ZM11 21H20L15.5 7Z" />
+<path transform="translate(142)" d="M0 34V0H7L17 16L27 0H34V34H28V11L17 27L6 11V34Z" />
+<path transform="translate(203)" d="M16-1Q32-1 32 17Q32 35 16 35Q0 35 0 17Q0-1 16-1ZM16 5Q6 5 6 17Q6 29 16 29Q26 29 26 17Q26 5 16 5Z" />
+<path transform="translate(261)" d="M0 34V0H6L22 23V0H28V34H22L6 11V34Z" />
+<path transform="translate(316)" d="M0 0H12Q30 0 30 17Q30 34 12 34H0ZM6 6V28H12Q24 28 24 17Q24 6 12 6Z" />
+<path transform="translate(401)" d="M29 5L25 10Q21 5 16 5Q6 5 6 17Q6 29 16 29Q21 29 25 24L29 29Q24 35 16 35Q0 35 0 17Q0-1 16-1Q24-1 29 5Z" />
+<path transform="translate(457)" d="M0 0H6V21Q6 29 14 29Q22 29 22 21V0H28V21Q28 35 14 35Q0 35 0 21Z" />
+<path transform="translate(512)" d="M0 0H28V6H17V34H11V6H0Z" />
+<path transform="translate(596)" d="M0 0H24V6H6V15H22V21H6V34H0Z" />
+<path transform="translate(647)" d="M0 0H6V34H0Z" />
+<path transform="translate(680)" d="M0 34V0H6L22 23V0H28V34H22L6 11V34Z" />
+<path transform="translate(735)" d="M0 0H6V34H0Z" />
+<path transform="translate(768)" d="M26 4L23 9Q18 5 13 5Q6 5 6 10Q6 13 15 15Q28 18 28 25Q28 35 14 35Q5 35 0 30L3 25Q8 29 14 29Q22 29 22 25Q22 21 13 19Q0 16 0 10Q0-1 13-1Q21-1 26 4Z" />
+<path transform="translate(822)" d="M0 0H6V14H22V0H28V34H22V20H6V34H0Z" />
+</g>
+</svg>

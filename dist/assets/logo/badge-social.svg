@@ -1,0 +1,55 @@
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024">
+<title>MAG WHEEL MEDIC — Diamond Cut Finish</title>
+<desc>Circular near-black badge with silver outlined lettering, concentric machining rings, a white MWM monogram, and an orange quarter-circle accent.</desc>
+<g id="badge">
+<circle cx="512" cy="512" r="496" fill="#0B0C0E" stroke="#9EA4AB" stroke-width="16" />
+<g id="machining-rings" fill="none" stroke="#2C3036" stroke-width="8">
+<circle cx="512" cy="512" r="350" />
+<circle cx="512" cy="512" r="290" />
+<circle cx="512" cy="512" r="230" />
+<circle cx="512" cy="512" r="168" />
+</g>
+<g id="top-lettering" fill="#9EA4AB" fill-rule="evenodd">
+<path transform="translate(512 512) rotate(-59) translate(-22 -446)" d="M0 60V0H11L22 24 33 0H44V60H33V22L22 44 11 22V60Z" />
+<path transform="translate(512 512) rotate(-49.5) translate(-22 -446)" d="M0 60 16 0H28L44 60H32L29 47H15L12 60ZM18 36H26L22 17Z" />
+<path transform="translate(512 512) rotate(-40) translate(-22 -446)" d="M43 9 35 18Q30 10 23 11Q11 11 11 30Q11 49 24 49Q29 49 33 46V36H23V25H44V52Q36 61 23 61Q0 61 0 30Q0 -1 23 -1Q36 -1 43 9Z" />
+<path transform="translate(512 512) rotate(-27) translate(-26 -446)" d="M0 0H12L18 39 26 8 34 39 40 0H52L40 60H29L26 44 23 60H12Z" />
+<path transform="translate(512 512) rotate(-17) translate(-22 -446)" d="M0 0H12V23H32V0H44V60H32V35H12V60H0Z" />
+<path transform="translate(512 512) rotate(-7.5) translate(-19 -446)" d="M0 0H38V11H12V24H34V35H12V49H38V60H0Z" />
+<path transform="translate(512 512) rotate(1.5) translate(-19 -446)" d="M0 0H38V11H12V24H34V35H12V49H38V60H0Z" />
+<path transform="translate(512 512) rotate(10.5) translate(-18 -446)" d="M0 0H12V49H36V60H0Z" />
+<path transform="translate(512 512) rotate(23.5) translate(-22 -446)" d="M0 60V0H11L22 24 33 0H44V60H33V22L22 44 11 22V60Z" />
+<path transform="translate(512 512) rotate(33) translate(-19 -446)" d="M0 0H38V11H12V24H34V35H12V49H38V60H0Z" />
+<path transform="translate(512 512) rotate(42.5) translate(-22 -446)" d="M0 0H19Q44 0 44 30T19 60H0ZM12 11V49H19Q32 49 32 30T19 11Z" />
+<path transform="translate(512 512) rotate(50.5) translate(-7 -446)" d="M0 0H14V60H0Z" />
+<path transform="translate(512 512) rotate(58.5) translate(-22 -446)" d="M44 9 36 18Q31 11 24 11Q12 11 12 30T24 49Q31 49 36 42L44 51Q36 61 24 61Q0 61 0 30T24 -1Q36 -1 44 9Z" />
+</g>
+<g id="bottom-lettering" fill="#9EA4AB" fill-rule="evenodd">
+<path transform="translate(512 512) rotate(56) translate(-19 388)" d="M0 0H17Q38 0 38 27T17 54H0ZM11 10V44H17Q27 44 27 27T17 10Z" />
+<path transform="translate(512 512) rotate(49) translate(-6 388)" d="M0 0H12V54H0Z" />
+<path transform="translate(512 512) rotate(42) translate(-20 388)" d="M0 54 14 0H26L40 54H29L26 43H14L11 54ZM17 33H23L20 17Z" />
+<path transform="translate(512 512) rotate(33.5) translate(-21 388)" d="M0 54V0H11L21 22 31 0H42V54H31V21L21 40 11 21V54Z" />
+<path transform="translate(512 512) rotate(25) translate(-20 388)" d="M20 -1Q40 -1 40 27T20 55Q0 55 0 27T20 -1ZM20 10Q11 10 11 27T20 44Q29 44 29 27T20 10Z" />
+<path transform="translate(512 512) rotate(16.5) translate(-20 388)" d="M0 54V0H11L29 33V0H40V54H29L11 21V54Z" />
+<path transform="translate(512 512) rotate(8) translate(-19 388)" d="M0 0H17Q38 0 38 27T17 54H0ZM11 10V44H17Q27 44 27 27T17 10Z" />
+<path transform="translate(512 512) rotate(-3) translate(-20 388)" d="M40 8 33 16Q29 10 21 10Q11 10 11 27T21 44Q29 44 33 38L40 46Q33 55 21 55Q0 55 0 27T21 -1Q33 -1 40 8Z" />
+<path transform="translate(512 512) rotate(-11.5) translate(-20 388)" d="M0 0H11V34Q11 44 20 44T29 34V0H40V35Q40 55 20 55T0 35Z" />
+<path transform="translate(512 512) rotate(-20) translate(-20 388)" d="M0 0H40V11H26V54H14V11H0Z" />
+<path transform="translate(512 512) rotate(-30.5) translate(-17 388)" d="M0 0H34V10H11V23H31V33H11V54H0Z" />
+<path transform="translate(512 512) rotate(-37) translate(-6 388)" d="M0 0H12V54H0Z" />
+<path transform="translate(512 512) rotate(-44) translate(-20 388)" d="M0 54V0H11L29 33V0H40V54H29L11 21V54Z" />
+<path transform="translate(512 512) rotate(-51) translate(-6 388)" d="M0 0H12V54H0Z" />
+<path transform="translate(512 512) rotate(-57.5) translate(-18 388)" d="M35 5 30 15Q23 10 17 10Q10 10 10 15Q10 19 21 23Q36 28 36 39Q36 55 18 55Q7 55 0 49L5 39Q12 45 19 45Q25 45 25 40Q25 36 14 32Q0 27 0 16Q0 -1 18 -1Q28 -1 35 5Z" />
+<path transform="translate(512 512) rotate(-65.5) translate(-20 388)" d="M0 0H11V21H29V0H40V54H29V32H11V54H0Z" />
+</g>
+<g id="monogram" fill="#EDEFF2">
+<path d="M192 610V449H241L294 511 345 449H383L401 610H351L348 520 296 596 238 519V610Z" />
+<path d="M390 447H434L459 535 488 447H522L549 534 577 447H622L570 610H529L503 528 476 610H438Z" />
+<path d="M598 610 628 449H665L698 511 743 449H778L788 610H744V521L696 597 652 519 645 610Z" />
+</g>
+<g id="orange-accent" fill="#FF7A1A">
+<path d="M512 224A288 288 0 0 1 800 512" fill="none" stroke="#FF7A1A" stroke-width="14" />
+<circle cx="800" cy="512" r="16" />
+</g>
+</g>
+</svg>

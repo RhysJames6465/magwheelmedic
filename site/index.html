@@ -16,6 +16,8 @@
 <meta property="og:image:alt" content="Mag Wheel Medic: a diamond-cut alloy wheel in a dark studio with the words Back to showroom">
 <meta property="og:locale" content="en_AU">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.magwheelmedic.com.au/assets/og.jpg">
+<meta name="twitter:image:alt" content="Mag Wheel Medic: a diamond-cut alloy wheel in a dark studio with the words Back to showroom">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AutoRepair","@id":"https://www.magwheelmedic.com.au/#business","name":"Mag Wheel Medic","url":"https://www.magwheelmedic.com.au/","logo":"https://www.magwheelmedic.com.au/assets/logo/favicon-512.png","image":"https://www.magwheelmedic.com.au/assets/og.jpg","description":"Alloy wheel repair and CNC diamond cutting workshop in Edmondson Park, Sydney.","telephone":"+61491070101","email":"info@magwheelmedic.com","address":{"@type":"PostalAddress","addressLocality":"Edmondson Park","addressRegion":"NSW","postalCode":"2174","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-33.9542572,"longitude":150.8421366},"areaServed":{"@type":"City","name":"Sydney"},"sameAs":["https://www.instagram.com/magwheelmedic/","https://maps.google.com/?cid=9683832127266013656"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Alloy wheel services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"CNC diamond cutting"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Gutter rash and scratch repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Crack and buckle repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Colour change and respray"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Powder coating"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Machine face repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Brake caliper painting"}}]}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I get a quote?","acceptedAnswer":{"@type":"Answer","text":"Send a full photo of the wheel and a close-up of the damage on WhatsApp to 0491 070 101, or give us a call. We'll come back with a quote. Quotes are free."}},{"@type":"Question","name":"What wheel damage can you repair?","acceptedAnswer":{"@type":"Answer","text":"Gutter (kerb) rash, scratches, corrosion and worn finishes, plus cracked and buckled alloy wheels, which we assess carefully for a safe, reliable repair."}},{"@type":"Question","name":"What is CNC diamond cutting?","acceptedAnswer":{"@type":"Answer","text":"It's how bright, two-tone diamond-cut alloys are restored. The wheel face is machined on a CNC lathe back to a sharp, factory-style finish, then sealed with a protective clear coat."}},{"@type":"Question","name":"Can you change the colour of my wheels?","acceptedAnswer":{"@type":"Answer","text":"Yes. We do colour matching, custom finishes and resprays sealed with a durable clear coat, plus powder coating (including shadow chrome) and brake caliper painting."}},{"@type":"Question","name":"Where are you, and which areas do you cover?","acceptedAnswer":{"@type":"Answer","text":"Our workshop is in Edmondson Park NSW 2174 and we work on wheels from all over Sydney. Work is by appointment, so call or WhatsApp to book."}}]}]}</script>
 <meta name="theme-color" content="#0B0C0E">
 <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
@@ -24,6 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/wheel-fallback.webp" fetchpriority="high">
 <link rel="preload" as="image" href="assets/bg1.jpg">
 <style>
 :root{
@@ -182,7 +185,8 @@ a.chip:hover{border-color:var(--silver)}
 .compare .handle::after{content:"";position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:var(--spark);box-shadow:0 0 0 6px rgba(255,122,26,.25);
   -webkit-mask:radial-gradient(circle,#000 99%,transparent);}
 .compare .handle::before{content:"\2194";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:1;color:var(--graphite);font:600 16px var(--body)}
-.compare{touch-action:pan-y;cursor:ew-resize}
+.compare{touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.compare img{-webkit-user-drag:none}
 .compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;pointer-events:none}
 .compare input:focus-visible~.handle::after{box-shadow:0 0 0 3px var(--graphite),0 0 0 5px var(--alloy)}
 .tag{position:absolute;top:14px;font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;border-radius:6px;background:rgba(11,12,14,.7);pointer-events:none}
@@ -325,8 +329,30 @@ figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 14px;font
   .card{width:auto;grid-column:auto!important;grid-row:auto!important;display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:10px}
   .card i{width:24px;height:24px;margin:0}
   .card i svg{width:12px;height:12px}
-  .card h3{font-size:12.5px;line-height:1.2}
+  .card h3{font-size:14px;line-height:1.25}
   .card p{display:none}
+}
+
+/* ===== B (fallback). STATIC STAGE =====
+   Set by window.__mwmStatic() when WebGL, three.js or the wheel model is unavailable.
+   The same content drops into normal flow: one hero screen (still wheel), then proof points, then services. No pinned scroll. */
+.stage-static #stage{height:auto}
+.stage-static #stage .sticky{position:relative;height:auto;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:100vh auto auto;grid-template-rows:100svh auto auto}
+.stage-static .bg1,.stage-static .wash,.stage-static .outline,.stage-static #pHero,.stage-static .sticky::after{grid-area:1/1/2/2} /* explicit end lines: an absolute item with an auto end spans to the container edge */
+.stage-static .bg2{grid-area:2/1/4/2;opacity:.28}
+.stage-static #gl,.stage-static .cue,.stage-static #pMid{display:none}
+.stage-static .panel{position:relative;inset:auto;opacity:1;pointer-events:auto}
+.stage-static .side-title,.stage-static .chips,.stage-static .top-head,.stage-static .cards{position:static;transform:none;max-width:none}
+.stage-static #pSide{grid-area:2/1;display:grid;gap:28px;padding:clamp(56px,8vw,104px) var(--gutter) clamp(32px,4vw,48px)}
+.stage-static .side-title p{max-width:52ch}
+.stage-static #pTop{grid-area:3/1;padding:clamp(32px,4vw,48px) var(--gutter) clamp(72px,9vw,120px)}
+.stage-static .top-head{position:relative;inset:auto;margin-bottom:28px} /* keeps its ::before scrim on the heading, not the whole panel */
+.stage-static .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:none;gap:14px;padding:0;max-width:1100px;margin:0 auto}
+.stage-static .card{width:auto;grid-column:auto;grid-row:auto}
+.stage-static .anchor{position:absolute;top:0;scroll-margin-top:72px}
+@media (max-width:900px){
+  .stage-static .cards{grid-template-columns:1fr 1fr;gap:8px}
+  .stage-static #pSide{padding-top:48px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -365,7 +391,7 @@ figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 14px;font
 <main id="top" tabindex="-1">
   <!-- B. HERO / 3D STAGE -->
   <section id="stage" aria-label="Introduction">
-    <div class="sticky">
+    <div class="sticky pending3d">
       <div class="bg bg1" id="bg1"></div>
       <div class="bg bg2" id="bg2"></div>
       <div class="wash"></div>
@@ -616,9 +642,27 @@ figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 14px;font
 <script>
 // Runs immediately (no dependencies): show the still wheel and release the loader after a short brand moment,
 // even if three.js or the 3D model are slow or blocked.
-document.querySelector('#stage .sticky').classList.add('pending3d');
-window.__releaseLoader=()=>{ if(window.__loaderReleased) return; window.__loaderReleased=true; window.__loaderAt=performance.now(); setTimeout(()=>document.getElementById('loader').classList.add('done'),250); };
+window.__releaseLoader=()=>{ if(window.__loaderReleased) return; window.__loaderReleased=true; window.__loaderAt=performance.now(); performance.mark('mwm-loader-released'); setTimeout(()=>document.getElementById('loader').classList.add('done'),250); };
 setTimeout(window.__releaseLoader,1100);
+// Graphics are optional; content and navigation are not. Any 3D failure (no WebGL, three.js didn't load, renderer
+// or model error) switches the stage to a static layout: all panels visible in normal flow, still wheel, no pinned scroll.
+window.__mwmStatic=reason=>{
+  const html=document.documentElement; if(html.classList.contains('stage-static')) return;
+  const sticky=document.querySelector('#stage .sticky');
+  html.classList.add('stage-static'); html.dataset.stage=reason;
+  sticky.classList.add('no3d'); sticky.classList.remove('pending3d');
+  sticky.querySelectorAll('[style]').forEach(el=>el.removeAttribute('style')); // drop any scroll choreography already applied
+  document.getElementById('gl')?.remove();
+  document.getElementById('pTop').prepend(document.getElementById('services')); // #services now lands on the services panel
+  window.__releaseLoader();
+};
+(()=>{ // no WebGL at all: go static now instead of waiting for three.js to download and fail
+  let ok=false;
+  try{ const c=document.createElement('canvas'), gl=c.getContext('webgl2')||c.getContext('webgl'); ok=!!gl; gl?.getExtension('WEBGL_lose_context')?.loseContext(); }catch(e){}
+  if(!ok) window.__mwmStatic('no-webgl');
+})();
+// Module scripts run before DOMContentLoaded; if the 3D module never started, it was blocked or failed to parse.
+document.addEventListener('DOMContentLoaded',()=>{ if(!window.__mwmBooted) window.__mwmStatic('module-failed'); });
 (()=>{
   const nav=document.getElementById('nav'),burger=document.getElementById('burger'),menu=document.getElementById('menu');
   const onScroll=()=>nav.classList.toggle('scrolled',scrollY>40);
@@ -644,6 +688,7 @@ setTimeout(window.__releaseLoader,1100);
     c.addEventListener('pointermove',e=>{if(!g0)return;if(!g0.drag){const dx=Math.abs(e.clientX-g0.x),dy=Math.abs(e.clientY-g0.y);if(dx>8&&dx>dy){g0.drag=true;c.setPointerCapture(e.pointerId);}else if(dy>8){g0=null;return;}}if(g0.drag)to(e);});
     c.addEventListener('pointerup',e=>{if(g0&&!g0.drag)to(e);g0=null;});
     c.addEventListener('pointercancel',()=>{g0=null;});
+    c.addEventListener('dragstart',e=>e.preventDefault()); // a native image drag cancels the pointer after one move
   });
   // D1 reviews: a horizontal scroller on narrow screens needs its own tab stop (Safari/Firefox won't add one)
   const qs=document.querySelector('.quotes'),qm=matchMedia('(max-width:900px)'),qa=()=>{if(qm.matches){qs.tabIndex=0;qs.setAttribute('role','region');qs.setAttribute('aria-label','Customer reviews, scroll sideways');}else{qs.removeAttribute('tabindex');qs.removeAttribute('role');qs.removeAttribute('aria-label');}};
@@ -669,10 +714,16 @@ setTimeout(window.__releaseLoader,1100);
 
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <script type="module">
-import * as THREE from 'three';
-import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
-import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 
+window.__mwmBooted=true;
+const isStatic=()=>document.documentElement.classList.contains('stage-static');
+window.__mwm={state:()=>({static:isStatic(),reason:document.documentElement.dataset.stage||null,looping:false,ready:false})};
+if(isStatic()) console.info('3D stage skipped:',document.documentElement.dataset.stage);
+else Promise.all([import('three'),import('three/addons/loaders/GLTFLoader.js'),import('three/addons/environments/RoomEnvironment.js')]).then(
+  ([THREE,{GLTFLoader},{RoomEnvironment}])=>{ try{ boot(THREE,GLTFLoader,RoomEnvironment); }catch(e){ console.warn('3D stage unavailable, using the static layout',e); window.__mwmStatic('init-error'); } },
+  e=>{ console.warn('three.js failed to load, using the static layout',e); window.__mwmStatic('three-failed'); });
+
+function boot(THREE,GLTFLoader,RoomEnvironment){
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const Q = new URLSearchParams(location.search);
 const $ = id => document.getElementById(id);
@@ -686,9 +737,7 @@ const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2, smooth=t=>t*t*(3-2*t);
 let loaderDone=!!window.__loaderReleased;
 const finish=()=>{ if(loaderDone) return; loaderDone=true; window.__releaseLoader(); };
 
-let renderer;
-try{ renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'}); }
-catch(e){ sticky.classList.add('no3d'); sticky.classList.remove('pending3d'); canvas.remove(); finish(); throw e; }
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'}); // throws without WebGL: boot()'s caller goes static
 renderer.setClearColor(0x000000,0);
 renderer.outputColorSpace=THREE.SRGBColorSpace;
 renderer.toneMapping=THREE.ACESFilmicToneMapping;
@@ -730,12 +779,12 @@ function onModel(gltf){
   const refl=m.clone(true); refl.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.transparent=true;o.material.opacity=.16;o.material.depthWrite=false}});
   M0.s.add(refl);
   const wasReleased=!!window.__loaderReleased;
-  ready=true; loadTxt.textContent='LOADING 100%'; finish(); sticky.classList.remove('pending3d');
+  ready=true; performance.mark('mwm-3d-ready'); loadTxt.textContent='LOADING 100%'; finish(); sticky.classList.remove('pending3d');
   introStart=performance.now()+(wasReleased?150:450); // roll-in starts as the loader (or placeholder) fades
 }
 function onFail(err){
-  console.error('wheel model failed',err);
-  sticky.classList.add('no3d'); sticky.classList.remove('pending3d'); finish();
+  console.warn('wheel model failed, using the static layout',err);
+  window.__mwmStatic('model-failed'); renderer.dispose();
 }
 // The model ships as base64 text (some hosts refuse binary .glb), decoded in memory: no data: URIs, no WebAssembly.
 const MODEL={url:'assets/wheel.glb.b64.txt',b64:true}; // deploy build swaps to {url:'assets/wheel.glb',b64:false}
@@ -832,7 +881,7 @@ const progress=()=>clamp((scrollY-stTop)/(stH-innerHeight));
 const tgt=new THREE.Vector3();
 
 function tick(now){
-  if(!onScreen){ looping=false; return; } // stage off-screen: stop drawing (battery/CPU)
+  if(!onScreen || isStatic()){ looping=false; return; } // stage off-screen or static fallback: stop drawing (battery/CPU)
   const dt=Math.min(.05,(now-last)/1000); last=now;
   p = pin ?? progress();
   pNow = (RM || Math.abs(p-pNow)>.15) ? p : pNow+(p-pNow)*(1-Math.exp(-dt*6)); // big jumps (menu links) snap straight to the scene
@@ -912,7 +961,8 @@ function tick(now){
 }
 requestAnimationFrame(tick);
 window.__setP=v=>{p=pNow=v;rmKey='';wake()};
-window.__mwm={state:()=>({looping,onScreen,ready,loaderDone})}; // read-only hook used by QA
+window.__mwm={state:()=>({static:isStatic(),reason:document.documentElement.dataset.stage||null,looping,onScreen,ready,loaderDone})}; // read-only hook used by QA
+}
 </script>
 </body>
 </html>

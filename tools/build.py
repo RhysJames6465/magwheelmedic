@@ -35,6 +35,9 @@ s=s.replace('{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/bui
             '{"imports":{"three":"./vendor/three/build/three.module.min.js","three/addons/":"./vendor/three/examples/jsm/"}}')
 s=s.replace("const MODEL={url:'assets/wheel.glb.b64.txt',b64:true};","const MODEL={url:'assets/wheel.glb',b64:false};")
 assert "jsdelivr" not in s and "b64:false" in s
+# build stamp: lets QA confirm which build a host is serving (view-source / curl)
+import hashlib
+s=s.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="mwm-build" content="'+hashlib.sha256(s.encode()).hexdigest()[:12]+'">',1)
 open(DST+"/index.html","w").write(s)
 open(DST+"/robots.txt","w").write(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}sitemap.xml\n")
 open(DST+"/sitemap.xml","w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>{DOMAIN}</loc><lastmod>2026-11-28</lastmod></url>\n</urlset>\n')

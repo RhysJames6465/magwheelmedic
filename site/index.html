@@ -85,7 +85,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* ===== LOADER ===== */
 .loader{position:fixed;inset:0;z-index:100;background:var(--graphite);display:grid;place-items:center;align-content:center;gap:18px;transition:opacity .9s var(--ease),visibility .9s}
-.loader.done{opacity:0;visibility:hidden}
+.loader.done{opacity:0;visibility:hidden;pointer-events:none} /* taps pass through during the .9s fade */
 .loader svg{width:56px;height:56px}
 .loader .arc{stroke-dasharray:116;stroke-dashoffset:116;animation:cut 1.4s var(--ease) infinite}
 @keyframes cut{60%{stroke-dashoffset:0}100%{stroke-dashoffset:-116}}

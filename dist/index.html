@@ -2,7 +2,7 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<meta name="mwm-build" content="0932d4f3f3c0">
+<meta name="mwm-build" content="e98dd837d9ef">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mag Wheel Medic | Alloy Wheel Repair & CNC Diamond Cutting Sydney</title>
 <meta name="description" content="Alloy wheel repair and CNC diamond cutting in Edmondson Park, Sydney. Gutter rash, buckles, cracks, colour changes and powder coating. Free photo quote.">
@@ -91,7 +91,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* ===== LOADER ===== */
 .loader{position:fixed;inset:0;z-index:100;background:var(--graphite);display:grid;place-items:center;align-content:center;gap:18px;transition:opacity .9s var(--ease),visibility .9s}
-.loader.done{opacity:0;visibility:hidden}
+.loader.done{opacity:0;visibility:hidden;pointer-events:none} /* taps pass through during the .9s fade */
 .loader svg{width:56px;height:56px}
 .loader .arc{stroke-dasharray:116;stroke-dashoffset:116;animation:cut 1.4s var(--ease) infinite}
 @keyframes cut{60%{stroke-dashoffset:0}100%{stroke-dashoffset:-116}}
